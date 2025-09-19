@@ -7,7 +7,7 @@ package javaapplication12;
 import java.util.Scanner;
 
 /**
- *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
+
  * @author RC_Student_lab
  */
 public class Registration {
